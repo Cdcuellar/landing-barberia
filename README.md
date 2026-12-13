@@ -2,7 +2,9 @@
 
 Landing page de demostración para una barbería ficticia en Popayán, Colombia. Forma parte de mi portafolio freelance.
 
-**Demo:** _(enlace de GitHub Pages aquí)_
+**Demo:** https://cdcuellar.github.io/landing-barberia/
+
+> ⚠️ **Sitio ficticio.** Barbería El Clásico no existe: el negocio, los precios, el horario y el número de WhatsApp (+57 300 000 0000) son datos de ejemplo creados para este proyecto de portafolio. No se atienden reservas reales.
 
 ## Qué incluye
 
