@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbería El Clásico · Cortes y barba en Popayán</title>
+  <meta name="description" content="Barbería El Clásico en Popayán: corte clásico, barba, afeitado con toalla caliente y más. Reserva tu turno por WhatsApp en segundos.">
+  <meta name="theme-color" content="#141210">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Barbería El Clásico · Popayán">
+  <meta property="og:description" content="El oficio de siempre, con el filo de hoy. Reserva tu turno por WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&h=630&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <!-- Marca que hay JavaScript para ocultar los elementos .reveal antes de su animación -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Barbería El Clásico, ir al inicio">
+        <span class="logo-small">Barbería</span>
+        <span class="logo-main">El Clásico</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="main-nav" id="menu-principal" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a class="btn btn-gold btn-sm nav-cta" href="https://wa.me/573000000000?text=Hola%2C%20Barber%C3%ADa%20El%20Cl%C3%A1sico.%20Quiero%20reservar%20un%20turno." target="_blank" rel="noopener">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ PORTADA ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=75" alt="" fetchpriority="high">
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-anim" style="--d:0">Popayán, Colombia · Desde 2009</p>
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-anim" style="--d:1">El oficio de siempre,</span>
+          <em class="hero-anim" style="--d:2">con el filo de hoy.</em>
+        </h1>
+        <p class="hero-sub hero-anim" style="--d:3">Cortes a tijera y máquina, barba perfilada a navaja y afeitado con toalla caliente. Sin afán, como se hacía antes.</p>
+        <div class="hero-actions hero-anim" style="--d:4">
+          <a class="btn btn-gold" href="https://wa.me/573000000000?text=Hola%2C%20Barber%C3%ADa%20El%20Cl%C3%A1sico.%20Quiero%20reservar%20un%20turno." target="_blank" rel="noopener">Reserva tu turno</a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#servicios" aria-label="Bajar a servicios">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Franja tipo poste de barbero -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Corte clásico</span><span>✦</span><span>Barba a navaja</span><span>✦</span><span>Toalla caliente</span><span>✦</span><span>Corte infantil</span><span>✦</span><span>Diseño de cejas</span><span>✦</span>
+        <span>Corte clásico</span><span>✦</span><span>Barba a navaja</span><span>✦</span><span>Toalla caliente</span><span>✦</span><span>Corte infantil</span><span>✦</span><span>Diseño de cejas</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section services" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">La carta</p>
+          <h2 id="servicios-title">Servicios</h2>
+          <p class="section-lead">Precios en pesos colombianos. Todos los servicios incluyen lavado y peinado final.</p>
+        </header>
+
+        <ul class="service-grid">
+          <li class="service-card reveal">
+            <span class="service-num">01</span>
+            <h3>Corte clásico</h3>
+            <p>Tijera y máquina, degradado limpio y acabado con navaja en la nuca.</p>
+            <div class="service-meta">
+              <span class="service-time">30 min</span>
+              <span class="service-leader" aria-hidden="true"></span>
+              <span class="service-price">$25.000</span>
+            </div>
+            <a class="service-link" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20reservar%3A%20Corte%20cl%C3%A1sico." target="_blank" rel="noopener">Reservar <span aria-hidden="true">→</span><span class="sr-only"> corte clásico</span></a>
+          </li>
+          <li class="service-card service-card--featured reveal">
+            <span class="service-badge">El más pedido</span>
+            <span class="service-num">02</span>
+            <h3>Corte + barba</h3>
+            <p>El combo completo: corte a tu gusto y barba perfilada con toalla tibia.</p>
+            <div class="service-meta">
+              <span class="service-time">45 min</span>
+              <span class="service-leader" aria-hidden="true"></span>
+              <span class="service-price">$35.000</span>
+            </div>
+            <a class="service-link" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20reservar%3A%20Corte%20%2B%20barba." target="_blank" rel="noopener">Reservar <span aria-hidden="true">→</span><span class="sr-only"> corte más barba</span></a>
+          </li>
+          <li class="service-card reveal">
+            <span class="service-num">03</span>
+            <h3>Arreglo de barba</h3>
+            <p>Rebaje, perfilado de líneas a navaja y aceite hidratante.</p>
+            <div class="service-meta">
+              <span class="service-time">20 min</span>
+              <span class="service-leader" aria-hidden="true"></span>
+              <span class="service-price">$15.000</span>
+            </div>
+            <a class="service-link" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20reservar%3A%20Arreglo%20de%20barba." target="_blank" rel="noopener">Reservar <span aria-hidden="true">→</span><span class="sr-only"> arreglo de barba</span></a>
+          </li>
+          <li class="service-card reveal">
+            <span class="service-num">04</span>
+            <h3>Afeitado con toalla caliente</h3>
+            <p>Afeitado tradicional a navaja con toallas calientes, espuma y bálsamo.</p>
+            <div class="service-meta">
+              <span class="service-time">30 min</span>
+              <span class="service-leader" aria-hidden="true"></span>
+              <span class="service-price">$20.000</span>
+            </div>
+            <a class="service-link" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20reservar%3A%20Afeitado%20con%20toalla%20caliente." target="_blank" rel="noopener">Reservar <span aria-hidden="true">→</span><span class="sr-only"> afeitado con toalla caliente</span></a>
+          </li>
+          <li class="service-card reveal">
+            <span class="service-num">05</span>
+            <h3>Corte infantil</h3>
+            <p>Para los menores de 12 años, con paciencia y buen pulso.</p>
+            <div class="service-meta">
+              <span class="service-time">25 min</span>
+              <span class="service-leader" aria-hidden="true"></span>
+              <span class="service-price">$18.000</span>
+            </div>
+            <a class="service-link" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20reservar%3A%20Corte%20infantil." target="_blank" rel="noopener">Reservar <span aria-hidden="true">→</span><span class="sr-only"> corte infantil</span></a>
+          </li>
+          <li class="service-card reveal">
+            <span class="service-num">06</span>
+            <h3>Diseño de cejas</h3>
+            <p>Limpieza y forma natural con navaja, sin exagerar.</p>
+            <div class="service-meta">
+              <span class="service-time">10 min</span>
+              <span class="service-leader" aria-hidden="true"></span>
+              <span class="service-price">$8.000</span>
+            </div>
+            <a class="service-link" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20reservar%3A%20Dise%C3%B1o%20de%20cejas." target="_blank" rel="noopener">Reservar <span aria-hidden="true">→</span><span class="sr-only"> diseño de cejas</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ POR QUÉ ELEGIRNOS ============ -->
+    <section class="section why" aria-labelledby="why-title">
+      <div class="container why-inner">
+        <header class="section-head reveal">
+          <p class="eyebrow">La casa</p>
+          <h2 id="why-title">Por qué elegirnos</h2>
+          <p class="section-lead">Una silla, una persona y el tiempo que haga falta. Así trabajamos desde el primer día.</p>
+        </header>
+
+        <ul class="why-list">
+          <li class="why-item reveal">
+            <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <circle cx="13" cy="36" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="35" cy="36" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M17 32 L36 6 M31 32 L12 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <h3>Manos con oficio</h3>
+            <p>Barberos con más de diez años de experiencia en cortes clásicos y modernos.</p>
+          </li>
+          <li class="why-item reveal">
+            <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M6 30 h26 a6 6 0 0 0 0 -12 H14 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M32 24 h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M10 36 h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>
+            </svg>
+            <h3>Navaja y toalla caliente</h3>
+            <p>El ritual del afeitado tradicional, con navaja desechable para cada cliente.</p>
+          </li>
+          <li class="why-item reveal">
+            <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M24 14 V24 L31 29" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>Turnos puntuales</h3>
+            <p>Reservas por WhatsApp y atención a la hora acordada. Tu tiempo también cuenta.</p>
+          </li>
+          <li class="why-item reveal">
+            <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M10 18 h22 v12 a9 9 0 0 1 -9 9 h-4 a9 9 0 0 1 -9 -9 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M32 21 h3 a5 5 0 0 1 0 10 h-3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M17 7 q3 3 0 6 M24 7 q3 3 0 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <h3>Café caucano de cortesía</h3>
+            <p>Mientras esperas, un tinto de la región y buena música de fondo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">El trabajo</p>
+          <h2 id="galeria-title">Galería</h2>
+          <p class="section-lead">Toca cualquier foto para verla en grande.</p>
+        </header>
+
+        <ul class="gallery-grid">
+          <li class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-full="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1600&q=80">
+              <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=70" alt="Silla de barbero de cuero negro junto a una pared de ladrillo" loading="lazy" width="800" height="1000">
+            </button>
+          </li>
+          <li class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-full="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1600&q=80">
+              <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=70" alt="Barbero tatuado recortando el cabello con navaja" loading="lazy" width="800" height="1000">
+            </button>
+          </li>
+          <li class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-full="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=80">
+              <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=70" alt="Tijeras, peine y productos de barbería sobre una tabla de pizarra" loading="lazy" width="800" height="1000">
+            </button>
+          </li>
+          <li class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-full="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1600&q=80">
+              <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=800&q=70" alt="Barbero recortando una barba con tijera, en blanco y negro" loading="lazy" width="800" height="1000">
+            </button>
+          </li>
+          <li class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-full="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1600&q=80">
+              <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=70" alt="Barbero con delantal secando el cabello de un cliente" loading="lazy" width="800" height="1000">
+            </button>
+          </li>
+          <li class="gallery-item reveal">
+            <button type="button" class="gallery-btn" data-full="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?auto=format&fit=crop&w=1600&q=80">
+              <img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?auto=format&fit=crop&w=800&q=70" alt="Barbero cortando el cabello de un cliente con tijeras" loading="lazy" width="800" height="1000">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ HORARIOS Y UBICACIÓN ============ -->
+    <section class="section hours" id="horarios" aria-labelledby="horarios-title">
+      <div class="container hours-inner">
+        <div class="hours-info reveal">
+          <p class="eyebrow">Visítanos</p>
+          <h2 id="horarios-title">Horarios y ubicación</h2>
+
+          <table class="hours-table">
+            <caption class="sr-only">Horario de atención</caption>
+            <tbody>
+              <tr data-days="1"><th scope="row">Lunes</th><td>9:00 a. m. – 8:00 p. m.</td></tr>
+              <tr data-days="2"><th scope="row">Martes</th><td>9:00 a. m. – 8:00 p. m.</td></tr>
+              <tr data-days="3"><th scope="row">Miércoles</th><td>9:00 a. m. – 8:00 p. m.</td></tr>
+              <tr data-days="4"><th scope="row">Jueves</th><td>9:00 a. m. – 8:00 p. m.</td></tr>
+              <tr data-days="5"><th scope="row">Viernes</th><td>9:00 a. m. – 8:00 p. m.</td></tr>
+              <tr data-days="6"><th scope="row">Sábado</th><td>9:00 a. m. – 8:00 p. m.</td></tr>
+              <tr data-days="0"><th scope="row">Domingo</th><td>9:00 a. m. – 2:00 p. m.</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-status" id="hours-status" aria-live="polite"></p>
+
+          <address class="address">
+            <strong>Barbería El Clásico</strong><br>
+            Popayán, Colombia
+          </address>
+        </div>
+
+        <div class="map-wrap reveal">
+          <iframe
+            title="Mapa de la ciudad de Popayán"
+            src="https://www.google.com/maps?q=Popay%C3%A1n%2C%20Cauca&z=13&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="container contact-inner">
+        <div class="contact-intro reveal">
+          <p class="eyebrow">Reservas</p>
+          <h2 id="contacto-title">Aparta tu silla</h2>
+          <p class="section-lead">Llena el formulario y te abrimos WhatsApp con el mensaje listo para enviar. Te confirmamos el turno en minutos.</p>
+          <ul class="contact-list">
+            <li><span>WhatsApp</span><a href="https://wa.me/573000000000" target="_blank" rel="noopener">+57 300 000 0000</a></li>
+            <li><span>Ubicación</span>Popayán, Colombia</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="f-nombre">Nombre</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required minlength="3" aria-describedby="e-nombre">
+            <p class="field-error" id="e-nombre"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-telefono">Teléfono</label>
+            <input id="f-telefono" name="telefono" type="tel" inputmode="numeric" autocomplete="tel" placeholder="300 000 0000" required aria-describedby="e-telefono">
+            <p class="field-error" id="e-telefono"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-servicio">Servicio</label>
+            <select id="f-servicio" name="servicio" required aria-describedby="e-servicio">
+              <option value="">Elige un servicio</option>
+              <option>Corte clásico ($25.000)</option>
+              <option>Corte + barba ($35.000)</option>
+              <option>Arreglo de barba ($15.000)</option>
+              <option>Afeitado con toalla caliente ($20.000)</option>
+              <option>Corte infantil ($18.000)</option>
+              <option>Diseño de cejas ($8.000)</option>
+            </select>
+            <p class="field-error" id="e-servicio"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-fecha">Fecha</label>
+            <input id="f-fecha" name="fecha" type="date" required aria-describedby="e-fecha">
+            <p class="field-error" id="e-fecha"></p>
+          </div>
+
+          <div class="field field--full">
+            <label for="f-mensaje">Mensaje <span class="optional">(opcional)</span></label>
+            <textarea id="f-mensaje" name="mensaje" rows="4" maxlength="400" placeholder="Hora preferida, estilo de corte, barbero…"></textarea>
+          </div>
+
+          <div class="field--full form-actions">
+            <button class="btn btn-gold" type="submit">Enviar por WhatsApp</button>
+            <p class="form-note" id="form-status" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-small">Barbería</span>
+          <span class="logo-main">El Clásico</span>
+        </a>
+        <p>Popayán, Colombia</p>
+      </div>
+      <ul class="social" aria-label="Redes sociales">
+        <li><a href="#" aria-label="Instagram (ejemplo)">Instagram</a></li>
+        <li><a href="#" aria-label="Facebook (ejemplo)">Facebook</a></li>
+        <li><a href="#" aria-label="TikTok (ejemplo)">TikTok</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Barbería El Clásico</p>
+      <p>Proyecto de demostración · Diseñado por Carlos Daniel Cuellar</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/573000000000?text=Hola%2C%20Barber%C3%ADa%20El%20Cl%C3%A1sico.%20Quiero%20reservar%20un%20turno." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M16 4C9.4 4 4 9 4 15.2c0 2.6 1 5 2.6 6.9L5 28l6.2-2.2c1.5.6 3.1.9 4.8.9 6.6 0 12-5 12-11.3S22.6 4 16 4Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M12 11.5c.3-.6.8-.6 1.1 0l.9 2c.1.3 0 .6-.2.8l-.6.7c.7 1.4 1.8 2.5 3.2 3.2l.7-.6c.2-.2.5-.3.8-.2l2 .9c.6.3.6.8 0 1.1-1 .9-2.4 1-3.6.4a10 10 0 0 1-4.7-4.7c-.6-1.2-.5-2.6.4-3.6Z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Vista ampliada de la galería">
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lb-btn lb-close" type="button" aria-label="Cerrar">×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Foto anterior">‹</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Foto siguiente">›</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
